@@ -10,3 +10,15 @@ env:
     value: "studio-1704117883-ed97d"
   - variable: NEXT_PUBLIC_FIREBASE_PROJECT_ID
     value: "studio-1704117883-ed97d"
+  - variable: STRIPE_SECRET_KEY
+    secret: STRIPE_SECRET_KEY
+    availability:
+      - RUNTIME
+  - variable: DATABASE_URL
+    secret: DATABASE_URL
+    availability:
+      - RUNTIME
+  - variable: RESEND_API_KEY
+    secret: RESEND_API_KEY
+    availability:
+      - RUNTIME
