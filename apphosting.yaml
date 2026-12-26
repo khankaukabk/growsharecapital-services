@@ -1,0 +1,12 @@
+runConfig:
+  maxInstances: 2
+
+env:
+  - variable: NEXT_PUBLIC_ROOT_DOMAIN
+    value: "services.growsharecapital.org"
+  - variable: NEXT_PUBLIC_BASE_URL
+    value: "https://services.growsharecapital.org"
+  - variable: GCLOUD_PROJECT
+    value: "studio-1704117883-ed97d"
+  - variable: NEXT_PUBLIC_FIREBASE_PROJECT_ID
+    value: "studio-1704117883-ed97d"
