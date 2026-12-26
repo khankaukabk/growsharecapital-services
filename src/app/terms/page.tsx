@@ -1,4 +1,4 @@
-// File: src/app/web-development/terms/page.tsx
+// File: src/app/terms/page.tsx
 import React from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description:
     'Terms of service, recurring billing, and hosting scope for GrowShare Capital LLC web development plans.',
   alternates: {
-    canonical: 'https://services.growsharecapital.org/web-development/terms',
+    canonical: 'https://services.growsharecapital.org/terms',
   },
 };
 
@@ -19,11 +19,11 @@ export default function WebDevelopmentTermsPage() {
       <header className="pt-14 pb-10 px-4 border-b border-stone-200 bg-white">
         <div className="max-w-4xl mx-auto">
           <Link
-            href="/web-development"
+            href="/"
             className="inline-flex items-center text-[10px] font-mono uppercase tracking-widest text-stone-500 hover:text-[#064E3B] transition-colors mb-8 no-underline"
           >
             <ArrowLeft className="w-3 h-3 mr-2" />
-            Back to Web Development
+            Back to Web Studio
           </Link>
           <div className="flex items-center gap-3 mb-4">
             <Shield className="w-6 h-6 text-[#D4AF37]" />

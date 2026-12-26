@@ -1,16 +1,16 @@
 // File: src/app/page.tsx
 import type { Metadata } from 'next';
-import ServicesHomeClient from './client-page';
+import WebDevelopmentClient from './web-dev-client';
 
 export const metadata: Metadata = {
-  title: "GrowShare Services | Custom Websites & Safura's Studio",
+  title: 'Custom Websites & Managed Hosting | GrowShare Web Studio',
   description:
-    "Managed Next.js website development and Cloud Run hosting starting at $35/month, alongside Safura's Bakery, Henna bookings, and Art.",
+    'Custom Next.js websites and managed Google Cloud Run hosting starting at $35/month. Built and maintained directly by software engineers.',
   alternates: {
     canonical: 'https://services.growsharecapital.org',
   },
 };
 
-export default function ServicesHomePage() {
-  return <ServicesHomeClient />;
+export default function HomePage() {
+  return <WebDevelopmentClient />;
 }

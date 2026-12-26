@@ -32,28 +32,53 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: '/web-development',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/web-development/terms',
+        destination: '/terms',
+        permanent: true,
+      },
+      {
+        source: '/web',
+        destination: '/',
+        permanent: true,
+      },
+      {
         source: '/services',
         destination: '/',
         permanent: true,
       },
       {
-        source: '/services/:path*',
-        destination: '/:path*',
+        source: '/services/web-development',
+        destination: '/',
         permanent: true,
       },
       {
-        source: '/web',
-        destination: '/web-development',
+        source: '/services/web-development/terms',
+        destination: '/terms',
+        permanent: true,
+      },
+      {
+        source: '/safuras',
+        destination: 'https://safuras.growsharecapital.org',
+        permanent: true,
+      },
+      {
+        source: '/safuras/:path*',
+        destination: 'https://safuras.growsharecapital.org/:path*',
         permanent: true,
       },
       {
         source: '/bakery',
-        destination: '/safuras/bakery',
+        destination: 'https://safuras.growsharecapital.org/bakery',
         permanent: true,
       },
       {
         source: '/safuras-bakery',
-        destination: '/safuras/bakery',
+        destination: 'https://safuras.growsharecapital.org/bakery',
         permanent: true,
       },
     ];

@@ -50,17 +50,17 @@ export const metadata: Metadata = {
     canonical: './',
   },
   title: {
-    default: 'GrowShare Services | Custom Websites & Studio',
-    template: '%s | GrowShare Services',
+    default: 'GrowShare Web Studio | Custom Websites & Managed Hosting',
+    template: '%s | GrowShare Web Studio',
   },
   description:
-    "Custom Next.js websites, managed Cloud Run hosting from $35/mo, and Safura's Bakery, Henna, and Art studio services.",
+    'Stop renting rigid templates. Custom Next.js websites and managed Google Cloud Run hosting for small businesses starting at $35/month.',
   openGraph: {
-    title: 'GrowShare Services | Custom Websites & Studio',
+    title: 'GrowShare Web Studio | Custom Websites & Managed Hosting',
     description:
-      "Custom Next.js websites with managed hosting from $35/mo, plus Safura's Bakery, Henna, and Art bookings.",
+      'Done-for-you custom Next.js websites and managed Cloud Run hosting starting at $35/month.',
     url: canonicalUrl,
-    siteName: 'GrowShare Services',
+    siteName: 'GrowShare Web Studio',
     locale: 'en_US',
     type: 'website',
     images: [
@@ -70,15 +70,15 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: 'image/jpeg',
-        alt: 'GrowShare Custom Websites & Studio Services',
+        alt: 'GrowShare Web Studio Custom Websites',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'GrowShare Services | Custom Websites & Studio',
+    title: 'GrowShare Web Studio | Custom Websites & Managed Hosting',
     description:
-      "Custom Next.js websites with managed hosting from $35/mo, plus Safura's Bakery, Henna, and Art bookings.",
+      'Done-for-you custom Next.js websites and managed Cloud Run hosting starting at $35/month.',
     images: [defaultOgImage],
   },
   robots: {

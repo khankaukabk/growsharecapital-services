@@ -1,4 +1,4 @@
-// File: src/app/web-development/page.tsx
+// File: src/app/web-dev-client.tsx
 'use client';
 
 import React, { useState, useEffect } from 'react';
@@ -43,7 +43,7 @@ const formatPhoneNumber = (value: string) => {
   return `(${phoneNumber.slice(0, 3)}) ${phoneNumber.slice(3, 6)}-${phoneNumber.slice(6, 10)}`;
 };
 
-export default function WebDevelopmentServicePage() {
+export default function WebDevelopmentClient() {
   const [selectedPlan, setSelectedPlan] = useState<{ name: string; price: number } | null>(null);
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -100,7 +100,7 @@ export default function WebDevelopmentServicePage() {
       phone,
       planName: selectedPlan.name,
       monthlyPrice: selectedPlan.price,
-      returnUrl: `${window.location.origin}/web-development`,
+      returnUrl: window.location.origin,
     });
 
     if (result?.url) {
@@ -237,7 +237,7 @@ export default function WebDevelopmentServicePage() {
                   >
                     I agree to the{' '}
                     <Link
-                      href="/web-development/terms"
+                      href="/terms"
                       className="text-[#D4AF37] hover:underline"
                       target="_blank"
                     >
@@ -382,11 +382,11 @@ export default function WebDevelopmentServicePage() {
                     <p className="text-stone-600 text-xs sm:text-sm font-serif mb-8 leading-relaxed max-w-md mx-auto">
                       Thank you. Our engineering team has your brief and will reach out shortly with next steps.
                     </p>
-                    <Link href="/">
+                    <a href="https://services.growsharecapital.org">
                       <Button className="h-12 px-8 text-[10px] font-mono uppercase tracking-[0.2em] font-bold bg-[#1C1917] text-white rounded-none hover:bg-stone-800 cursor-pointer">
-                        Return to Services Overview
+                        Return to Web Studio
                       </Button>
-                    </Link>
+                    </a>
                   </div>
                 )}
               </div>
@@ -395,7 +395,10 @@ export default function WebDevelopmentServicePage() {
 
           {!isSuccess && (
             <FadeIn delay={0.2}>
-              <div className="max-w-5xl mx-auto bg-white border border-stone-300 shadow-sm p-6 sm:p-10 md:p-16 mb-16 sm:mb-24 text-center rounded-none">
+              <div
+                id="why-custom"
+                className="max-w-5xl mx-auto bg-white border border-stone-300 shadow-sm p-6 sm:p-10 md:p-16 mb-16 sm:mb-24 text-center rounded-none scroll-mt-24"
+              >
                 <h2 className="text-2xl sm:text-3xl font-serif mb-3 sm:mb-4 text-stone-900 font-light">
                   Stop Renting Templates.
                 </h2>
